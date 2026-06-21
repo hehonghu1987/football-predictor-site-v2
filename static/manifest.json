@@ -1,0 +1,22 @@
+{
+  "name": "赛前权重台 - 足球预测分析",
+  "short_name": "赛前权重台",
+  "description": "自动录入比赛赔率，智能分析赛前概率",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b1116",
+  "theme_color": "#0b1116",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "/static/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/static/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

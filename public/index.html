@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>赛前权重台</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+  </head>
+  <body>
+    <div class="shell">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-mark">SP</span>
+          <div>
+            <strong>赛前权重台</strong>
+            <span>自动录入 · 自动分析 · 一键复制</span>
+          </div>
+        </div>
+        <div class="toolbar">
+          <button class="icon-button" id="refreshButton" title="同步比赛">
+            <i data-lucide="refresh-cw"></i>
+            <span>同步</span>
+          </button>
+          <button class="icon-button ghost" id="historyButton" title="查看历史">
+            <i data-lucide="clock-3"></i>
+            <span>历史</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="workspace">
+        <section class="match-column">
+          <div class="hero-strip">
+            <img src="/static/assets/hero-football-analytics.png" alt="">
+            <div class="hero-overlay">
+              <div class="metric">
+                <span id="matchCount">0</span>
+                <small>场比赛</small>
+              </div>
+              <div class="metric">
+                <span id="syncState">待同步</span>
+                <small>同步状态</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="control-row">
+            <div class="segmented" role="tablist">
+              <button class="active" data-mode="auto">自动录入</button>
+              <button data-mode="manual">手动录入</button>
+            </div>
+            <label class="select-wrap">
+              <span>范围</span>
+              <select id="daysSelect">
+                <option value="1">1天</option>
+                <option value="3">3天</option>
+                <option value="7" selected>7天</option>
+                <option value="14">14天</option>
+              </select>
+            </label>
+          </div>
+
+          <div id="autoPanel">
+            <div class="filters">
+              <div class="search-box">
+                <i data-lucide="search"></i>
+                <input id="searchInput" placeholder="球队 / 联赛 / 编号">
+              </div>
+              <select id="leagueFilter">
+                <option value="">全部联赛</option>
+              </select>
+            </div>
+            <div class="match-list" id="matchList"></div>
+          </div>
+
+          <form class="manual-panel hidden" id="manualPanel">
+            <div class="form-grid">
+              <label>联赛<input id="manualLeague" value="手动分析"></label>
+              <label>主队<input id="manualHome" placeholder="主队"></label>
+              <label>客队<input id="manualAway" placeholder="客队"></label>
+              <label>主胜赔率<input id="manualHomeOdds" type="number" step="0.01" min="1.01" value="2.10"></label>
+              <label>平局赔率<input id="manualDrawOdds" type="number" step="0.01" min="1.01" value="3.20"></label>
+              <label>客胜赔率<input id="manualAwayOdds" type="number" step="0.01" min="1.01" value="3.10"></label>
+            </div>
+            <button class="primary wide" type="submit">
+              <i data-lucide="calculator"></i>
+              <span>生成手动文案</span>
+            </button>
+          </form>
+        </section>
+
+        <section class="analysis-column">
+          <div class="selected-match" id="selectedMatch">
+            <span class="eyebrow">当前比赛</span>
+            <h1>正在读取比赛</h1>
+            <p>打开后会自动同步，并生成第一场比赛的分析文案。</p>
+          </div>
+
+          <div class="action-band">
+            <button class="primary" id="predictButton" disabled>
+              <i data-lucide="radar"></i>
+              <span>重新预测</span>
+            </button>
+            <button class="secondary text-secondary" id="reportButton" disabled title="生成分析文案">
+              <i data-lucide="file-text"></i>
+              <span>生成文案</span>
+            </button>
+            <button class="secondary" id="copyButton" disabled title="复制文案">
+              <i data-lucide="copy"></i>
+            </button>
+          </div>
+
+          <div class="result-area" id="resultArea">
+            <div class="empty-state">
+              <i data-lucide="activity"></i>
+              <span>打开后自动分析</span>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <aside class="drawer hidden" id="historyDrawer">
+      <div class="drawer-head">
+        <strong>预测历史</strong>
+        <button class="icon-only" id="closeHistory" title="关闭">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+      <div id="historyList" class="history-list"></div>
+    </aside>
+
+    <div class="toast hidden" id="toast"></div>
+    <script src="/static/app.js"></script>
+  </body>
+</html>

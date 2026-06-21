@@ -1,0 +1,847 @@
+{
+  "success": true,
+  "source": "sporttery",
+  "from_cache": false,
+  "fetched_at": "2026-06-21T21:18:10.255580+08:00",
+  "fetched_at_epoch": 1782047890.2555919,
+  "matches": [
+    {
+      "id": "notice-26087-01",
+      "match_num": "第26087期-01",
+      "league": "世界杯",
+      "league_code": "NOTICE",
+      "home_team": "荷兰",
+      "away_team": "瑞典",
+      "match_date": "2026-06-21",
+      "match_time": "",
+      "kickoff": "",
+      "status": "Notice",
+      "is_hot": false,
+      "odds": {
+        "had": {
+          "home": 2.34,
+          "draw": 3.21,
+          "away": 3.31,
+          "goal_line": "",
+          "updated_at": "估算赔率"
+        }
+      },
+      "source": "sporttery_notice",
+      "notice_url": "https://www.sporttery.cn/ctzc/zcgg/20260616/10054244.html"
+    },
+    {
+      "id": "notice-26087-02",
+      "match_num": "第26087期-02",
+      "league": "世界杯",
+      "league_code": "NOTICE",
+      "home_team": "德国",
+      "away_team": "科特迪瓦",
+      "match_date": "2026-06-21",
+      "match_time": "",
+      "kickoff": "",
+      "status": "Notice",
+      "is_hot": false,
+      "odds": {
+        "had": {
+          "home": 2.17,
+          "draw": 3.15,
+          "away": 3.47,
+          "goal_line": "",
+          "updated_at": "估算赔率"
+        }
+      },
+      "source": "sporttery_notice",
+      "notice_url": "https://www.sporttery.cn/ctzc/zcgg/20260616/10054244.html"
+    },
+    {
+      "id": "notice-26087-03",
+      "match_num": "第26087期-03",
+      "league": "世界杯",
+      "league_code": "NOTICE",
+      "home_team": "突尼斯",
+      "away_team": "日本",
+      "match_date": "2026-06-21",
+      "match_time": "",
+      "kickoff": "",
+      "status": "Notice",
+      "is_hot": false,
+      "odds": {
+        "had": {
+          "home": 3.29,
+          "draw": 3.27,
+          "away": 2.45,
+          "goal_line": "",
+          "updated_at": "估算赔率"
+        }
+      },
+      "source": "sporttery_notice",
+      "notice_url": "https://www.sporttery.cn/ctzc/zcgg/20260616/10054244.html"
+    },
+    {
+      "id": "2040247",
+      "match_num": "周日037",
+      "league": "世界杯",
+      "league_code": "WCC",
+      "home_team": "西班牙",
+      "away_team": "沙特阿拉伯",
+      "match_date": "2026-06-22",
+      "match_time": "00:00:00",
+      "kickoff": "2026-06-22T00:00:00+08:00",
+      "status": "Selling",
+      "is_hot": true,
+      "odds": {
+        "had": {
+          "home": 1.99,
+          "draw": 3.09,
+          "away": 3.63,
+          "goal_line": "",
+          "updated_at": "估算赔率"
+        }
+      },
+      "source": "sporttery"
+    },
+    {
+      "id": "2040248",
+      "match_num": "周日038",
+      "league": "世界杯",
+      "league_code": "WCC",
+      "home_team": "比利时",
+      "away_team": "伊朗",
+      "match_date": "2026-06-22",
+      "match_time": "03:00:00",
+      "kickoff": "2026-06-22T03:00:00+08:00",
+      "status": "Selling",
+      "is_hot": false,
+      "odds": {
+        "had": {
+          "home": 1.26,
+          "draw": 4.76,
+          "away": 7.95,
+          "goal_line": "",
+          "updated_at": "2026-06-21 18:04:41"
+        },
+        "hhad": {
+          "home": 1.89,
+          "draw": 3.72,
+          "away": 3.02,
+          "goal_line": "-1",
+          "updated_at": "2026-06-21 18:04:15"
+        }
+      },
+      "source": "sporttery"
+    },
+    {
+      "id": "2040249",
+      "match_num": "周日039",
+      "league": "世界杯",
+      "league_code": "WCC",
+      "home_team": "乌拉圭",
+      "away_team": "佛得角",
+      "match_date": "2026-06-22",
+      "match_time": "06:00:00",
+      "kickoff": "2026-06-22T06:00:00+08:00",
+      "status": "Selling",
+      "is_hot": false,
+      "odds": {
+        "had": {
+          "home": 1.28,
+          "draw": 4.2,
+          "away": 9.05,
+          "goal_line": "",
+          "updated_at": "2026-06-21 21:08:31"
+        },
+        "hhad": {
+          "home": 2.04,
+          "draw": 3.35,
+          "away": 2.95,
+          "goal_line": "-1",
+          "updated_at": "2026-06-21 21:08:38"
+        }
+      },
+      "source": "sporttery"
+    },
+    {
+      "id": "2040250",
+      "match_num": "周日040",
+      "league": "世界杯",
+      "league_code": "WCC",
+      "home_team": "新西兰",
+      "away_team": "埃及",
+      "match_date": "2026-06-22",
+      "match_time": "09:00:00",
+      "kickoff": "2026-06-22T09:00:00+08:00",
+      "status": "Selling",
+      "is_hot": false,
+      "odds": {
+        "had": {
+          "home": 6.0,
+          "draw": 3.87,
+          "away": 1.42,
+          "goal_line": "",
+          "updated_at": "2026-06-21 17:31:19"
+        },
+        "hhad": {
+          "home": 2.46,
+          "draw": 3.3,
+          "away": 2.38,
+          "goal_line": "+1",
+          "updated_at": "2026-06-21 17:31:24"
+        }
+      },
+      "source": "sporttery"
+    },
+    {
+      "id": "2040251",
+      "match_num": "周一041",
+      "league": "世界杯",
+      "league_code": "WCC",
+      "home_team": "阿根廷",
+      "away_team": "奥地利",
+      "match_date": "2026-06-23",
+      "match_time": "01:00:00",
+      "kickoff": "2026-06-23T01:00:00+08:00",
+      "status": "Selling",
+      "is_hot": true,
+      "odds": {
+        "had": {
+          "home": 1.4,
+          "draw": 3.98,
+          "away": 6.1,
+          "goal_line": "",
+          "updated_at": "2026-06-21 15:58:43"
+        },
+        "hhad": {
+          "home": 2.28,
+          "draw": 3.48,
+          "away": 2.48,
+          "goal_line": "-1",
+          "updated_at": "2026-06-21 15:58:51"
+        }
+      },
+      "source": "sporttery"
+    },
+    {
+      "id": "2040252",
+      "match_num": "周一042",
+      "league": "世界杯",
+      "league_code": "WCC",
+      "home_team": "法国",
+      "away_team": "伊拉克",
+      "match_date": "2026-06-23",
+      "match_time": "05:00:00",
+      "kickoff": "2026-06-23T05:00:00+08:00",
+      "status": "Selling",
+      "is_hot": true,
+      "odds": {
+        "had": {
+          "home": 2.02,
+          "draw": 3.1,
+          "away": 3.6,
+          "goal_line": "",
+          "updated_at": "估算赔率"
+        }
+      },
+      "source": "sporttery"
+    },
+    {
+      "id": "2040253",
+      "match_num": "周一043",
+      "league": "世界杯",
+      "league_code": "WCC",
+      "home_team": "挪威",
+      "away_team": "塞内加尔",
+      "match_date": "2026-06-23",
+      "match_time": "08:00:00",
+      "kickoff": "2026-06-23T08:00:00+08:00",
+      "status": "Selling",
+      "is_hot": false,
+      "odds": {
+        "had": {
+          "home": 1.95,
+          "draw": 3.3,
+          "away": 3.2,
+          "goal_line": "",
+          "updated_at": "2026-06-21 15:35:20"
+        },
+        "hhad": {
+          "home": 3.88,
+          "draw": 3.82,
+          "away": 1.64,
+          "goal_line": "-1",
+          "updated_at": "2026-06-21 15:35:29"
+        }
+      },
+      "source": "sporttery"
+    },
+    {
+      "id": "2040254",
+      "match_num": "周一044",
+      "league": "世界杯",
+      "league_code": "WCC",
+      "home_team": "约旦",
+      "away_team": "阿尔及利亚",
+      "match_date": "2026-06-23",
+      "match_time": "11:00:00",
+      "kickoff": "2026-06-23T11:00:00+08:00",
+      "status": "Selling",
+      "is_hot": false,
+      "odds": {
+        "had": {
+          "home": 5.82,
+          "draw": 3.8,
+          "away": 1.44,
+          "goal_line": "",
+          "updated_at": "2026-06-21 11:47:10"
+        },
+        "hhad": {
+          "home": 2.4,
+          "draw": 3.35,
+          "away": 2.42,
+          "goal_line": "+1",
+          "updated_at": "2026-06-21 11:47:19"
+        }
+      },
+      "source": "sporttery"
+    },
+    {
+      "id": "2040255",
+      "match_num": "周二045",
+      "league": "世界杯",
+      "league_code": "WCC",
+      "home_team": "葡萄牙",
+      "away_team": "乌兹别克斯坦",
+      "match_date": "2026-06-24",
+      "match_time": "01:00:00",
+      "kickoff": "2026-06-24T01:00:00+08:00",
+      "status": "Selling",
+      "is_hot": true,
+      "odds": {
+        "had": {
+          "home": 2.2,
+          "draw": 3.16,
+          "away": 3.44,
+          "goal_line": "",
+          "updated_at": "估算赔率"
+        }
+      },
+      "source": "sporttery"
+    },
+    {
+      "id": "2040256",
+      "match_num": "周二046",
+      "league": "世界杯",
+      "league_code": "WCC",
+      "home_team": "英格兰",
+      "away_team": "加纳",
+      "match_date": "2026-06-24",
+      "match_time": "04:00:00",
+      "kickoff": "2026-06-24T04:00:00+08:00",
+      "status": "Selling",
+      "is_hot": true,
+      "odds": {
+        "had": {
+          "home": 2.13,
+          "draw": 3.14,
+          "away": 3.5,
+          "goal_line": "",
+          "updated_at": "估算赔率"
+        }
+      },
+      "source": "sporttery"
+    },
+    {
+      "id": "2040257",
+      "match_num": "周二047",
+      "league": "世界杯",
+      "league_code": "WCC",
+      "home_team": "巴拿马",
+      "away_team": "克罗地亚",
+      "match_date": "2026-06-24",
+      "match_time": "07:00:00",
+      "kickoff": "2026-06-24T07:00:00+08:00",
+      "status": "Selling",
+      "is_hot": false,
+      "odds": {
+        "had": {
+          "home": 6.0,
+          "draw": 3.95,
+          "away": 1.41,
+          "goal_line": "",
+          "updated_at": "2026-06-21 09:15:03"
+        },
+        "hhad": {
+          "home": 2.42,
+          "draw": 3.4,
+          "away": 2.37,
+          "goal_line": "+1",
+          "updated_at": "2026-06-21 09:15:03"
+        }
+      },
+      "source": "sporttery"
+    },
+    {
+      "id": "2040258",
+      "match_num": "周二048",
+      "league": "世界杯",
+      "league_code": "WCC",
+      "home_team": "哥伦比亚",
+      "away_team": "刚果(金)",
+      "match_date": "2026-06-24",
+      "match_time": "10:00:00",
+      "kickoff": "2026-06-24T10:00:00+08:00",
+      "status": "Selling",
+      "is_hot": false,
+      "odds": {
+        "had": {
+          "home": 1.36,
+          "draw": 3.85,
+          "away": 7.5,
+          "goal_line": "",
+          "updated_at": "2026-06-21 09:15:03"
+        },
+        "hhad": {
+          "home": 2.27,
+          "draw": 3.3,
+          "away": 2.6,
+          "goal_line": "-1",
+          "updated_at": "2026-06-21 09:15:03"
+        }
+      },
+      "source": "sporttery"
+    },
+    {
+      "id": "notice-26088-01",
+      "match_num": "第26088期-01",
+      "league": "世界杯",
+      "league_code": "NOTICE",
+      "home_team": "瑞士",
+      "away_team": "加拿大",
+      "match_date": "2026-06-25",
+      "match_time": "",
+      "kickoff": "",
+      "status": "Notice",
+      "is_hot": false,
+      "odds": {
+        "had": {
+          "home": 2.62,
+          "draw": 3.3,
+          "away": 3.06,
+          "goal_line": "",
+          "updated_at": "估算赔率"
+        }
+      },
+      "source": "sporttery_notice",
+      "notice_url": "https://www.sporttery.cn/ctzc/zcgg/20260616/10054244.html"
+    },
+    {
+      "id": "notice-26088-02",
+      "match_num": "第26088期-02",
+      "league": "世界杯",
+      "league_code": "NOTICE",
+      "home_team": "苏格兰",
+      "away_team": "巴西",
+      "match_date": "2026-06-25",
+      "match_time": "",
+      "kickoff": "",
+      "status": "Notice",
+      "is_hot": false,
+      "odds": {
+        "had": {
+          "home": 3.74,
+          "draw": 3.11,
+          "away": 2.03,
+          "goal_line": "",
+          "updated_at": "估算赔率"
+        }
+      },
+      "source": "sporttery_notice",
+      "notice_url": "https://www.sporttery.cn/ctzc/zcgg/20260616/10054244.html"
+    },
+    {
+      "id": "notice-26088-03",
+      "match_num": "第26088期-03",
+      "league": "世界杯",
+      "league_code": "NOTICE",
+      "home_team": "捷克",
+      "away_team": "墨西哥",
+      "match_date": "2026-06-25",
+      "match_time": "",
+      "kickoff": "",
+      "status": "Notice",
+      "is_hot": false,
+      "odds": {
+        "had": {
+          "home": 3.11,
+          "draw": 3.33,
+          "away": 2.61,
+          "goal_line": "",
+          "updated_at": "估算赔率"
+        }
+      },
+      "source": "sporttery_notice",
+      "notice_url": "https://www.sporttery.cn/ctzc/zcgg/20260616/10054244.html"
+    },
+    {
+      "id": "notice-26088-04",
+      "match_num": "第26088期-04",
+      "league": "世界杯",
+      "league_code": "NOTICE",
+      "home_team": "南非",
+      "away_team": "韩国",
+      "match_date": "2026-06-25",
+      "match_time": "",
+      "kickoff": "",
+      "status": "Notice",
+      "is_hot": false,
+      "odds": {
+        "had": {
+          "home": 3.15,
+          "draw": 3.32,
+          "away": 2.58,
+          "goal_line": "",
+          "updated_at": "估算赔率"
+        }
+      },
+      "source": "sporttery_notice",
+      "notice_url": "https://www.sporttery.cn/ctzc/zcgg/20260616/10054244.html"
+    },
+    {
+      "id": "notice-26121-03",
+      "match_num": "第26121期-03",
+      "league": "世界杯",
+      "league_code": "NOTICE",
+      "home_team": "波黑",
+      "away_team": "卡塔尔",
+      "match_date": "2026-06-25",
+      "match_time": "",
+      "kickoff": "",
+      "status": "Notice",
+      "is_hot": false,
+      "odds": {
+        "had": {
+          "home": 2.41,
+          "draw": 3.23,
+          "away": 3.25,
+          "goal_line": "",
+          "updated_at": "估算赔率"
+        }
+      },
+      "source": "sporttery_notice",
+      "notice_url": "https://www.sporttery.cn/ctzc/zcgg/20260616/10054244.html"
+    },
+    {
+      "id": "notice-26121-07",
+      "match_num": "第26121期-07",
+      "league": "世界杯",
+      "league_code": "NOTICE",
+      "home_team": "摩洛哥",
+      "away_team": "海地",
+      "match_date": "2026-06-25",
+      "match_time": "",
+      "kickoff": "",
+      "status": "Notice",
+      "is_hot": false,
+      "odds": {
+        "had": {
+          "home": 2.69,
+          "draw": 3.33,
+          "away": 2.99,
+          "goal_line": "",
+          "updated_at": "估算赔率"
+        }
+      },
+      "source": "sporttery_notice",
+      "notice_url": "https://www.sporttery.cn/ctzc/zcgg/20260616/10054244.html"
+    },
+    {
+      "id": "notice-26088-05",
+      "match_num": "第26088期-05",
+      "league": "世界杯",
+      "league_code": "NOTICE",
+      "home_team": "厄瓜多尔",
+      "away_team": "德国",
+      "match_date": "2026-06-26",
+      "match_time": "",
+      "kickoff": "",
+      "status": "Notice",
+      "is_hot": false,
+      "odds": {
+        "had": {
+          "home": 3.6,
+          "draw": 3.16,
+          "away": 2.16,
+          "goal_line": "",
+          "updated_at": "估算赔率"
+        }
+      },
+      "source": "sporttery_notice",
+      "notice_url": "https://www.sporttery.cn/ctzc/zcgg/20260616/10054244.html"
+    },
+    {
+      "id": "notice-26088-06",
+      "match_num": "第26088期-06",
+      "league": "世界杯",
+      "league_code": "NOTICE",
+      "home_team": "日本",
+      "away_team": "瑞典",
+      "match_date": "2026-06-26",
+      "match_time": "",
+      "kickoff": "",
+      "status": "Notice",
+      "is_hot": false,
+      "odds": {
+        "had": {
+          "home": 2.65,
+          "draw": 3.32,
+          "away": 3.02,
+          "goal_line": "",
+          "updated_at": "估算赔率"
+        }
+      },
+      "source": "sporttery_notice",
+      "notice_url": "https://www.sporttery.cn/ctzc/zcgg/20260616/10054244.html"
+    },
+    {
+      "id": "notice-26088-07",
+      "match_num": "第26088期-07",
+      "league": "世界杯",
+      "league_code": "NOTICE",
+      "home_team": "突尼斯",
+      "away_team": "荷兰",
+      "match_date": "2026-06-26",
+      "match_time": "",
+      "kickoff": "",
+      "status": "Notice",
+      "is_hot": false,
+      "odds": {
+        "had": {
+          "home": 3.6,
+          "draw": 3.16,
+          "away": 2.16,
+          "goal_line": "",
+          "updated_at": "估算赔率"
+        }
+      },
+      "source": "sporttery_notice",
+      "notice_url": "https://www.sporttery.cn/ctzc/zcgg/20260616/10054244.html"
+    },
+    {
+      "id": "notice-26088-08",
+      "match_num": "第26088期-08",
+      "league": "世界杯",
+      "league_code": "NOTICE",
+      "home_team": "土耳其",
+      "away_team": "美国",
+      "match_date": "2026-06-26",
+      "match_time": "",
+      "kickoff": "",
+      "status": "Notice",
+      "is_hot": false,
+      "odds": {
+        "had": {
+          "home": 3.04,
+          "draw": 3.35,
+          "away": 2.67,
+          "goal_line": "",
+          "updated_at": "估算赔率"
+        }
+      },
+      "source": "sporttery_notice",
+      "notice_url": "https://www.sporttery.cn/ctzc/zcgg/20260616/10054244.html"
+    },
+    {
+      "id": "notice-26122-03",
+      "match_num": "第26122期-03",
+      "league": "世界杯",
+      "league_code": "NOTICE",
+      "home_team": "库拉索",
+      "away_team": "科特迪瓦",
+      "match_date": "2026-06-26",
+      "match_time": "",
+      "kickoff": "",
+      "status": "Notice",
+      "is_hot": false,
+      "odds": {
+        "had": {
+          "home": 2.9,
+          "draw": 3.4,
+          "away": 2.8,
+          "goal_line": "",
+          "updated_at": "估算赔率"
+        }
+      },
+      "source": "sporttery_notice",
+      "notice_url": "https://www.sporttery.cn/ctzc/zcgg/20260616/10054244.html"
+    },
+    {
+      "id": "notice-26122-11",
+      "match_num": "第26122期-11",
+      "league": "世界杯",
+      "league_code": "NOTICE",
+      "home_team": "巴拉圭",
+      "away_team": "澳大利亚",
+      "match_date": "2026-06-26",
+      "match_time": "",
+      "kickoff": "",
+      "status": "Notice",
+      "is_hot": false,
+      "odds": {
+        "had": {
+          "home": 2.65,
+          "draw": 3.32,
+          "away": 3.02,
+          "goal_line": "",
+          "updated_at": "估算赔率"
+        }
+      },
+      "source": "sporttery_notice",
+      "notice_url": "https://www.sporttery.cn/ctzc/zcgg/20260616/10054244.html"
+    },
+    {
+      "id": "notice-26088-09",
+      "match_num": "第26088期-09",
+      "league": "世界杯",
+      "league_code": "NOTICE",
+      "home_team": "挪威",
+      "away_team": "法国",
+      "match_date": "2026-06-27",
+      "match_time": "",
+      "kickoff": "",
+      "status": "Notice",
+      "is_hot": false,
+      "odds": {
+        "had": {
+          "home": 3.71,
+          "draw": 3.12,
+          "away": 2.06,
+          "goal_line": "",
+          "updated_at": "估算赔率"
+        }
+      },
+      "source": "sporttery_notice",
+      "notice_url": "https://www.sporttery.cn/ctzc/zcgg/20260616/10054244.html"
+    },
+    {
+      "id": "notice-26088-10",
+      "match_num": "第26088期-10",
+      "league": "世界杯",
+      "league_code": "NOTICE",
+      "home_team": "乌拉圭",
+      "away_team": "西班牙",
+      "match_date": "2026-06-27",
+      "match_time": "",
+      "kickoff": "",
+      "status": "Notice",
+      "is_hot": false,
+      "odds": {
+        "had": {
+          "home": 3.32,
+          "draw": 3.26,
+          "away": 2.42,
+          "goal_line": "",
+          "updated_at": "估算赔率"
+        }
+      },
+      "source": "sporttery_notice",
+      "notice_url": "https://www.sporttery.cn/ctzc/zcgg/20260616/10054244.html"
+    },
+    {
+      "id": "notice-26088-11",
+      "match_num": "第26088期-11",
+      "league": "世界杯",
+      "league_code": "NOTICE",
+      "home_team": "克罗地亚",
+      "away_team": "加纳",
+      "match_date": "2026-06-28",
+      "match_time": "",
+      "kickoff": "",
+      "status": "Notice",
+      "is_hot": false,
+      "odds": {
+        "had": {
+          "home": 2.44,
+          "draw": 3.24,
+          "away": 3.22,
+          "goal_line": "",
+          "updated_at": "估算赔率"
+        }
+      },
+      "source": "sporttery_notice",
+      "notice_url": "https://www.sporttery.cn/ctzc/zcgg/20260616/10054244.html"
+    },
+    {
+      "id": "notice-26088-12",
+      "match_num": "第26088期-12",
+      "league": "世界杯",
+      "league_code": "NOTICE",
+      "home_team": "巴拿马",
+      "away_team": "英格兰",
+      "match_date": "2026-06-28",
+      "match_time": "",
+      "kickoff": "",
+      "status": "Notice",
+      "is_hot": false,
+      "odds": {
+        "had": {
+          "home": 3.67,
+          "draw": 3.14,
+          "away": 2.1,
+          "goal_line": "",
+          "updated_at": "估算赔率"
+        }
+      },
+      "source": "sporttery_notice",
+      "notice_url": "https://www.sporttery.cn/ctzc/zcgg/20260616/10054244.html"
+    },
+    {
+      "id": "notice-26088-13",
+      "match_num": "第26088期-13",
+      "league": "世界杯",
+      "league_code": "NOTICE",
+      "home_team": "哥伦比亚",
+      "away_team": "葡萄牙",
+      "match_date": "2026-06-28",
+      "match_time": "",
+      "kickoff": "",
+      "status": "Notice",
+      "is_hot": false,
+      "odds": {
+        "had": {
+          "home": 3.32,
+          "draw": 3.26,
+          "away": 2.42,
+          "goal_line": "",
+          "updated_at": "估算赔率"
+        }
+      },
+      "source": "sporttery_notice",
+      "notice_url": "https://www.sporttery.cn/ctzc/zcgg/20260616/10054244.html"
+    },
+    {
+      "id": "notice-26088-14",
+      "match_num": "第26088期-14",
+      "league": "世界杯",
+      "league_code": "NOTICE",
+      "home_team": "约旦",
+      "away_team": "阿根廷",
+      "match_date": "2026-06-28",
+      "match_time": "",
+      "kickoff": "",
+      "status": "Notice",
+      "is_hot": false,
+      "odds": {
+        "had": {
+          "home": 3.81,
+          "draw": 3.09,
+          "away": 1.97,
+          "goal_line": "",
+          "updated_at": "估算赔率"
+        }
+      },
+      "source": "sporttery_notice",
+      "notice_url": "https://www.sporttery.cn/ctzc/zcgg/20260616/10054244.html"
+    }
+  ],
+  "count": 33,
+  "notice_url": "https://www.sporttery.cn/ctzc/zcgg/20260616/10054244.html"
+}

@@ -1,0 +1,176 @@
+{
+  "世界杯::荷兰": {
+    "data": {
+      "team": "荷兰",
+      "form": {
+        "matches_played": 5,
+        "goals_for_avg": 1.4,
+        "goals_against_avg": 1.4,
+        "goals_for_home_avg": 1.568,
+        "goals_against_home_avg": 1.232,
+        "goals_for_away_avg": 1.19,
+        "goals_against_away_avg": 1.6099999999999999
+      },
+      "strength": 65,
+      "results": {
+        "wins": 2,
+        "draws": 2,
+        "losses": 1,
+        "home_wins": 1,
+        "home_draws": 1,
+        "home_losses": 0,
+        "away_wins": 1,
+        "away_draws": 1,
+        "away_losses": 1
+      },
+      "recent": [],
+      "source": "estimated"
+    },
+    "fetched_at": 1782036184.900446
+  },
+  "世界杯::瑞典": {
+    "data": {
+      "team": "瑞典",
+      "form": {
+        "matches_played": 5,
+        "goals_for_avg": 1.4,
+        "goals_against_avg": 1.4,
+        "goals_for_home_avg": 1.568,
+        "goals_against_home_avg": 1.232,
+        "goals_for_away_avg": 1.19,
+        "goals_against_away_avg": 1.6099999999999999
+      },
+      "strength": 65,
+      "results": {
+        "wins": 2,
+        "draws": 2,
+        "losses": 1,
+        "home_wins": 1,
+        "home_draws": 1,
+        "home_losses": 0,
+        "away_wins": 1,
+        "away_draws": 1,
+        "away_losses": 1
+      },
+      "recent": [],
+      "source": "estimated"
+    },
+    "fetched_at": 1782036184.90147
+  },
+  "手动录入::主队": {
+    "data": {
+      "team": "主队",
+      "form": {
+        "matches_played": 5,
+        "goals_for_avg": 1.4,
+        "goals_against_avg": 1.4,
+        "goals_for_home_avg": 1.568,
+        "goals_against_home_avg": 1.232,
+        "goals_for_away_avg": 1.19,
+        "goals_against_away_avg": 1.6099999999999999
+      },
+      "strength": 65,
+      "results": {
+        "wins": 2,
+        "draws": 2,
+        "losses": 1,
+        "home_wins": 1,
+        "home_draws": 1,
+        "home_losses": 0,
+        "away_wins": 1,
+        "away_draws": 1,
+        "away_losses": 1
+      },
+      "recent": [],
+      "source": "estimated"
+    },
+    "fetched_at": 1782047898.005482
+  },
+  "手动录入::客队": {
+    "data": {
+      "team": "客队",
+      "form": {
+        "matches_played": 5,
+        "goals_for_avg": 1.4,
+        "goals_against_avg": 1.4,
+        "goals_for_home_avg": 1.568,
+        "goals_against_home_avg": 1.232,
+        "goals_for_away_avg": 1.19,
+        "goals_against_away_avg": 1.6099999999999999
+      },
+      "strength": 65,
+      "results": {
+        "wins": 2,
+        "draws": 2,
+        "losses": 1,
+        "home_wins": 1,
+        "home_draws": 1,
+        "home_losses": 0,
+        "away_wins": 1,
+        "away_draws": 1,
+        "away_losses": 1
+      },
+      "recent": [],
+      "source": "estimated"
+    },
+    "fetched_at": 1782047898.006735
+  },
+  "世界杯::西班牙": {
+    "data": {
+      "team": "西班牙",
+      "form": {
+        "matches_played": 5,
+        "goals_for_avg": 2.1,
+        "goals_against_avg": 0.8,
+        "goals_for_home_avg": 2.3520000000000003,
+        "goals_against_home_avg": 0.7040000000000001,
+        "goals_for_away_avg": 1.785,
+        "goals_against_away_avg": 0.9199999999999999
+      },
+      "strength": 88,
+      "results": {
+        "wins": 2,
+        "draws": 2,
+        "losses": 1,
+        "home_wins": 1,
+        "home_draws": 1,
+        "home_losses": 0,
+        "away_wins": 1,
+        "away_draws": 1,
+        "away_losses": 1
+      },
+      "recent": [],
+      "source": "estimated"
+    },
+    "fetched_at": 1782047908.299196
+  },
+  "世界杯::沙特阿拉伯": {
+    "data": {
+      "team": "沙特阿拉伯",
+      "form": {
+        "matches_played": 5,
+        "goals_for_avg": 1.2,
+        "goals_against_avg": 1.5,
+        "goals_for_home_avg": 1.344,
+        "goals_against_home_avg": 1.32,
+        "goals_for_away_avg": 1.02,
+        "goals_against_away_avg": 1.7249999999999999
+      },
+      "strength": 62,
+      "results": {
+        "wins": 2,
+        "draws": 2,
+        "losses": 1,
+        "home_wins": 1,
+        "home_draws": 1,
+        "home_losses": 0,
+        "away_wins": 1,
+        "away_draws": 1,
+        "away_losses": 1
+      },
+      "recent": [],
+      "source": "estimated"
+    },
+    "fetched_at": 1782047908.300274
+  }
+}

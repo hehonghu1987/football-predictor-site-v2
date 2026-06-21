@@ -1,0 +1,898 @@
+[
+  {
+    "created_at": "2026-06-21T21:18:28.301701+08:00",
+    "match": {
+      "id": "2040247",
+      "match_num": "周日037",
+      "league": "世界杯",
+      "home_team": "西班牙",
+      "away_team": "沙特阿拉伯",
+      "kickoff": "2026-06-22T00:00:00+08:00",
+      "source": "sporttery",
+      "handicap": null
+    },
+    "odds": {
+      "home": 1.99,
+      "draw": 3.09,
+      "away": 3.63
+    },
+    "xg": {
+      "home": 1.59,
+      "away": 0.93,
+      "total": 2.52
+    },
+    "probabilities": {
+      "home": 0.5338,
+      "draw": 0.2568,
+      "away": 0.2094
+    },
+    "poisson_probabilities": {
+      "home": 0.5237,
+      "draw": 0.2522,
+      "away": 0.2241
+    },
+    "implied_probabilities": {
+      "home": 0.4562,
+      "draw": 0.2938,
+      "away": 0.2501
+    },
+    "recommendation": {
+      "key": "home",
+      "label": "主胜",
+      "odds": 1.99,
+      "probability": 0.5337808551934747,
+      "ev": 0.062223901835014805
+    },
+    "value_pick": {
+      "key": "home",
+      "label": "主胜",
+      "odds": 1.99,
+      "probability": 0.5337808551934747,
+      "ev": 0.062223901835014805
+    },
+    "options": [
+      {
+        "key": "home",
+        "label": "主胜",
+        "odds": 1.99,
+        "probability": 0.5337808551934747,
+        "ev": 0.062223901835014805
+      },
+      {
+        "key": "draw",
+        "label": "平局",
+        "odds": 3.09,
+        "probability": 0.25676962695572875,
+        "ev": -0.20658185270679819
+      },
+      {
+        "key": "away",
+        "label": "客胜",
+        "odds": 3.63,
+        "probability": 0.20944951785079644,
+        "ev": -0.23969825020160895
+      }
+    ],
+    "scores": [
+      {
+        "score": "1-0",
+        "probability": 0.1271359360410163,
+        "outcome": "home",
+        "base_p": 0.1330816553771913,
+        "form_p": 0.11821735703675382
+      },
+      {
+        "score": "2-0",
+        "probability": 0.1000347744851301,
+        "outcome": "home",
+        "base_p": 0.09633241568441223,
+        "form_p": 0.1055883126862069
+      },
+      {
+        "score": "2-1",
+        "probability": 0.0935163825053039,
+        "outcome": "home",
+        "base_p": 0.09046217122038534,
+        "form_p": 0.09809769943268175
+      },
+      {
+        "score": "3-0",
+        "probability": 0.05304136343670744,
+        "outcome": "home",
+        "base_p": 0.046487420500305694,
+        "form_p": 0.06287227784131004
+      },
+      {
+        "score": "3-1",
+        "probability": 0.049557564397382604,
+        "outcome": "home",
+        "base_p": 0.04365459916078055,
+        "form_p": 0.05841201225228568
+      }
+    ],
+    "overall_scores": [
+      {
+        "score": "1-0",
+        "probability": 0.1271359360410163,
+        "outcome": "home",
+        "base_p": 0.1330816553771913,
+        "form_p": 0.11821735703675382
+      },
+      {
+        "score": "1-1",
+        "probability": 0.1189155324630352,
+        "outcome": "draw",
+        "base_p": 0.1249720087417244,
+        "form_p": 0.10983081804500137
+      },
+      {
+        "score": "2-0",
+        "probability": 0.1000347744851301,
+        "outcome": "home",
+        "base_p": 0.09633241568441223,
+        "form_p": 0.1055883126862069
+      },
+      {
+        "score": "2-1",
+        "probability": 0.0935163825053039,
+        "outcome": "home",
+        "base_p": 0.09046217122038534,
+        "form_p": 0.09809769943268175
+      },
+      {
+        "score": "0-0",
+        "probability": 0.08162642187273161,
+        "outcome": "draw",
+        "base_p": 0.09192506422736434,
+        "form_p": 0.06617845834078254
+      }
+    ],
+    "goals": {
+      "buckets": {
+        "0-1": 0.2852,
+        "2-3": 0.468,
+        "4+": 0.2468
+      },
+      "over25": 0.3221,
+      "under25": 0.6779,
+      "btts": 0.3367
+    },
+    "confidence": 0.6458,
+    "confidence_label": "中等",
+    "model": {
+      "name": "多模型融合 v3",
+      "basis": [
+        "胜平负赔率隐含概率",
+        "泊松进球分布",
+        "体彩实时赔率",
+        "球队实力估算",
+        "历史交锋参考"
+      ],
+      "limitations": [
+        "未接入积分排名、伤停、首发和天气",
+        "暂无让球盘校验"
+      ],
+      "data_quality": {
+        "score": 0.77,
+        "label": "较完整"
+      }
+    },
+    "model_detail": {
+      "fusion_weights": {
+        "poisson_base": 0.42,
+        "poisson_form": 0.28,
+        "strength_diff": 0.3
+      },
+      "sub_models": {
+        "poisson_base": {
+          "home_xg": 1.45,
+          "away_xg": 0.94,
+          "probs": {
+            "home": 0.4891,
+            "draw": 0.2664,
+            "away": 0.2446
+          }
+        },
+        "poisson_form": {
+          "home_xg": 1.79,
+          "away_xg": 0.93,
+          "probs": {
+            "home": 0.5757,
+            "draw": 0.2309,
+            "away": 0.1934
+          }
+        },
+        "strength_diff": {
+          "probs": {
+            "home": 0.5573,
+            "draw": 0.2674,
+            "away": 0.1753
+          },
+          "home_strength": 88,
+          "away_strength": 62
+        }
+      }
+    },
+    "risks": [
+      "球队战绩为估算值，非实时数据"
+    ],
+    "team_context": {
+      "loaded": true,
+      "home_form_available": true,
+      "away_form_available": true,
+      "h2h_available": true
+    }
+  },
+  {
+    "created_at": "2026-06-21T21:18:18.007912+08:00",
+    "match": {
+      "id": "notice-26087-04",
+      "match_num": "手动",
+      "league": "手动录入",
+      "home_team": "主队",
+      "away_team": "客队",
+      "kickoff": "",
+      "source": "manual",
+      "handicap": null
+    },
+    "odds": {
+      "home": 2.0,
+      "draw": 3.2,
+      "away": 2.8
+    },
+    "xg": {
+      "home": 1.45,
+      "away": 1.11,
+      "total": 2.56
+    },
+    "probabilities": {
+      "home": 0.443,
+      "draw": 0.2632,
+      "away": 0.2937
+    },
+    "poisson_probabilities": {
+      "home": 0.4497,
+      "draw": 0.2616,
+      "away": 0.2887
+    },
+    "implied_probabilities": {
+      "home": 0.4275,
+      "draw": 0.2672,
+      "away": 0.3053
+    },
+    "recommendation": {
+      "key": "home",
+      "label": "主胜",
+      "odds": 2.0,
+      "probability": 0.4430476813217438,
+      "ev": -0.11390463735651235
+    },
+    "value_pick": {
+      "key": "home",
+      "label": "主胜",
+      "odds": 2.0,
+      "probability": 0.4430476813217438,
+      "ev": -0.11390463735651235
+    },
+    "options": [
+      {
+        "key": "home",
+        "label": "主胜",
+        "odds": 2.0,
+        "probability": 0.4430476813217438,
+        "ev": -0.11390463735651235
+      },
+      {
+        "key": "away",
+        "label": "客胜",
+        "odds": 2.8,
+        "probability": 0.29371311764544267,
+        "ev": -0.1776032705927606
+      },
+      {
+        "key": "draw",
+        "label": "平局",
+        "odds": 3.2,
+        "probability": 0.2632392010328135,
+        "ev": -0.1576345566949967
+      }
+    ],
+    "scores": [
+      {
+        "score": "1-0",
+        "probability": 0.11214454561669387,
+        "outcome": "home",
+        "base_p": 0.11715689991052992,
+        "form_p": 0.1046260141759398
+      },
+      {
+        "score": "2-1",
+        "probability": 0.09019190338612454,
+        "outcome": "home",
+        "base_p": 0.0897498880517362,
+        "form_p": 0.09085492638770705
+      },
+      {
+        "score": "2-0",
+        "probability": 0.0813756805333789,
+        "outcome": "home",
+        "base_p": 0.08370265531890553,
+        "form_p": 0.07788521835508896
+      },
+      {
+        "score": "3-1",
+        "probability": 0.04368437706968942,
+        "outcome": "home",
+        "base_p": 0.04274782478449445,
+        "form_p": 0.04508920549748186
+      },
+      {
+        "score": "3-0",
+        "probability": 0.039381573952190045,
+        "outcome": "home",
+        "base_p": 0.03986753099354188,
+        "form_p": 0.038652638390162274
+      }
+    ],
+    "overall_scores": [
+      {
+        "score": "1-1",
+        "probability": 0.12419212867690084,
+        "outcome": "draw",
+        "base_p": 0.12562108826054874,
+        "form_p": 0.12204868930142894
+      },
+      {
+        "score": "1-0",
+        "probability": 0.11214454561669387,
+        "outcome": "home",
+        "base_p": 0.11715689991052992,
+        "form_p": 0.1046260141759398
+      },
+      {
+        "score": "2-1",
+        "probability": 0.09019190338612454,
+        "outcome": "home",
+        "base_p": 0.0897498880517362,
+        "form_p": 0.09085492638770705
+      },
+      {
+        "score": "0-1",
+        "probability": 0.0855392612470468,
+        "outcome": "away",
+        "base_p": 0.08791463788048318,
+        "form_p": 0.08197619629689223
+      },
+      {
+        "score": "2-0",
+        "probability": 0.0813756805333789,
+        "outcome": "home",
+        "base_p": 0.08370265531890553,
+        "form_p": 0.07788521835508896
+      }
+    ],
+    "goals": {
+      "buckets": {
+        "0-1": 0.275,
+        "2-3": 0.469,
+        "4+": 0.256
+      },
+      "over25": 0.3304,
+      "under25": 0.6696,
+      "btts": 0.3594
+    },
+    "confidence": 0.5272,
+    "confidence_label": "偏弱",
+    "model": {
+      "name": "多模型融合 v3",
+      "basis": [
+        "胜平负赔率隐含概率",
+        "泊松进球分布",
+        "手动输入赔率",
+        "球队实力估算",
+        "历史交锋参考"
+      ],
+      "limitations": [
+        "未接入积分排名、伤停、首发和天气",
+        "暂无让球盘校验"
+      ],
+      "data_quality": {
+        "score": 0.69,
+        "label": "中等"
+      }
+    },
+    "model_detail": {
+      "fusion_weights": {
+        "poisson_base": 0.42,
+        "poisson_form": 0.28,
+        "strength_diff": 0.3
+      },
+      "sub_models": {
+        "poisson_base": {
+          "home_xg": 1.43,
+          "away_xg": 1.07,
+          "probs": {
+            "home": 0.4521,
+            "draw": 0.2648,
+            "away": 0.2831
+          }
+        },
+        "poisson_form": {
+          "home_xg": 1.49,
+          "away_xg": 1.17,
+          "probs": {
+            "home": 0.4461,
+            "draw": 0.2567,
+            "away": 0.2971
+          }
+        },
+        "strength_diff": {
+          "probs": {
+            "home": 0.4275,
+            "draw": 0.2672,
+            "away": 0.3053
+          },
+          "home_strength": 65,
+          "away_strength": 65
+        }
+      }
+    },
+    "risks": [
+      "球队战绩为估算值，非实时数据"
+    ],
+    "team_context": {
+      "loaded": true,
+      "home_form_available": true,
+      "away_form_available": true,
+      "h2h_available": true
+    }
+  },
+  {
+    "created_at": "2026-06-21T18:03:04.902782+08:00",
+    "match": {
+      "id": "notice-26087-01",
+      "match_num": "第26087期-01",
+      "league": "世界杯",
+      "home_team": "荷兰",
+      "away_team": "瑞典",
+      "kickoff": "",
+      "source": "sporttery_notice",
+      "handicap": null
+    },
+    "odds": {
+      "home": 2.0,
+      "draw": 3.2,
+      "away": 2.8
+    },
+    "xg": {
+      "home": 1.45,
+      "away": 1.11,
+      "total": 2.56
+    },
+    "probabilities": {
+      "home": 0.443,
+      "draw": 0.2632,
+      "away": 0.2937
+    },
+    "poisson_probabilities": {
+      "home": 0.4497,
+      "draw": 0.2616,
+      "away": 0.2887
+    },
+    "implied_probabilities": {
+      "home": 0.4275,
+      "draw": 0.2672,
+      "away": 0.3053
+    },
+    "recommendation": {
+      "key": "home",
+      "label": "主胜",
+      "odds": 2.0,
+      "probability": 0.4430476813217438,
+      "ev": -0.11390463735651235
+    },
+    "value_pick": {
+      "key": "home",
+      "label": "主胜",
+      "odds": 2.0,
+      "probability": 0.4430476813217438,
+      "ev": -0.11390463735651235
+    },
+    "options": [
+      {
+        "key": "home",
+        "label": "主胜",
+        "odds": 2.0,
+        "probability": 0.4430476813217438,
+        "ev": -0.11390463735651235
+      },
+      {
+        "key": "away",
+        "label": "客胜",
+        "odds": 2.8,
+        "probability": 0.29371311764544267,
+        "ev": -0.1776032705927606
+      },
+      {
+        "key": "draw",
+        "label": "平局",
+        "odds": 3.2,
+        "probability": 0.2632392010328135,
+        "ev": -0.1576345566949967
+      }
+    ],
+    "scores": [
+      {
+        "score": "1-0",
+        "probability": 0.11214454561669387,
+        "outcome": "home",
+        "base_p": 0.11715689991052992,
+        "form_p": 0.1046260141759398
+      },
+      {
+        "score": "2-1",
+        "probability": 0.09019190338612454,
+        "outcome": "home",
+        "base_p": 0.0897498880517362,
+        "form_p": 0.09085492638770705
+      },
+      {
+        "score": "2-0",
+        "probability": 0.0813756805333789,
+        "outcome": "home",
+        "base_p": 0.08370265531890553,
+        "form_p": 0.07788521835508896
+      },
+      {
+        "score": "3-1",
+        "probability": 0.04368437706968942,
+        "outcome": "home",
+        "base_p": 0.04274782478449445,
+        "form_p": 0.04508920549748186
+      },
+      {
+        "score": "3-0",
+        "probability": 0.039381573952190045,
+        "outcome": "home",
+        "base_p": 0.03986753099354188,
+        "form_p": 0.038652638390162274
+      }
+    ],
+    "overall_scores": [
+      {
+        "score": "1-1",
+        "probability": 0.12419212867690084,
+        "outcome": "draw",
+        "base_p": 0.12562108826054874,
+        "form_p": 0.12204868930142894
+      },
+      {
+        "score": "1-0",
+        "probability": 0.11214454561669387,
+        "outcome": "home",
+        "base_p": 0.11715689991052992,
+        "form_p": 0.1046260141759398
+      },
+      {
+        "score": "2-1",
+        "probability": 0.09019190338612454,
+        "outcome": "home",
+        "base_p": 0.0897498880517362,
+        "form_p": 0.09085492638770705
+      },
+      {
+        "score": "0-1",
+        "probability": 0.0855392612470468,
+        "outcome": "away",
+        "base_p": 0.08791463788048318,
+        "form_p": 0.08197619629689223
+      },
+      {
+        "score": "2-0",
+        "probability": 0.0813756805333789,
+        "outcome": "home",
+        "base_p": 0.08370265531890553,
+        "form_p": 0.07788521835508896
+      }
+    ],
+    "goals": {
+      "buckets": {
+        "0-1": 0.275,
+        "2-3": 0.469,
+        "4+": 0.256
+      },
+      "over25": 0.3304,
+      "under25": 0.6696,
+      "btts": 0.3594
+    },
+    "confidence": 0.48,
+    "confidence_label": "偏弱",
+    "model": {
+      "name": "多模型融合 v3",
+      "basis": [
+        "胜平负赔率隐含概率",
+        "泊松进球分布",
+        "体彩官方赛程公告",
+        "球队实力估算",
+        "历史交锋参考"
+      ],
+      "limitations": [
+        "未接入积分排名、伤停、首发和天气",
+        "本场胜平负赔率尚未开售，当前赔率为占位估算",
+        "暂无让球盘校验"
+      ],
+      "data_quality": {
+        "score": 0.46,
+        "label": "基础"
+      }
+    },
+    "model_detail": {
+      "fusion_weights": {
+        "poisson_base": 0.42,
+        "poisson_form": 0.28,
+        "strength_diff": 0.3
+      },
+      "sub_models": {
+        "poisson_base": {
+          "home_xg": 1.43,
+          "away_xg": 1.07,
+          "probs": {
+            "home": 0.4521,
+            "draw": 0.2648,
+            "away": 0.2831
+          }
+        },
+        "poisson_form": {
+          "home_xg": 1.49,
+          "away_xg": 1.17,
+          "probs": {
+            "home": 0.4461,
+            "draw": 0.2567,
+            "away": 0.2971
+          }
+        },
+        "strength_diff": {
+          "probs": {
+            "home": 0.4275,
+            "draw": 0.2672,
+            "away": 0.3053
+          },
+          "home_strength": 65,
+          "away_strength": 65
+        }
+      }
+    },
+    "risks": [
+      "赔率尚未开售，当前只是赛程占位预览",
+      "三项概率接近，分歧较大",
+      "数据维度偏少，不能把倾向强度等同于命中率",
+      "球队战绩为估算值，非实时数据"
+    ],
+    "team_context": {
+      "loaded": true,
+      "home_form_available": true,
+      "away_form_available": true,
+      "h2h_available": true
+    }
+  },
+  {
+    "created_at": "2026-06-03T00:29:09.345418+08:00",
+    "match": {
+      "id": "2040086",
+      "match_num": "周二202",
+      "league": "国际赛",
+      "home_team": "格鲁吉亚",
+      "away_team": "罗马尼亚",
+      "kickoff": "2026-06-03T01:00:00+08:00",
+      "source": "sporttery",
+      "handicap": {
+        "home": 4.66,
+        "draw": 3.65,
+        "away": 1.56,
+        "goal_line": "-1",
+        "updated_at": "2026-06-02 18:35:13"
+      }
+    },
+    "odds": {
+      "home": 2.07,
+      "draw": 3.02,
+      "away": 3.17
+    },
+    "xg": {
+      "home": 1.39,
+      "away": 1.0,
+      "total": 2.39
+    },
+    "probabilities": {
+      "home": 0.4475,
+      "draw": 0.2792,
+      "away": 0.2734
+    },
+    "poisson_probabilities": {
+      "home": 0.4596,
+      "draw": 0.2706,
+      "away": 0.2697
+    },
+    "implied_probabilities": {
+      "home": 0.4276,
+      "draw": 0.2931,
+      "away": 0.2792
+    },
+    "recommendation": {
+      "key": "home",
+      "label": "主胜",
+      "odds": 2.07,
+      "probability": 0.44747211952832633,
+      "ev": -0.0737327125763646
+    },
+    "options": [
+      {
+        "key": "home",
+        "label": "主胜",
+        "odds": 2.07,
+        "probability": 0.44747211952832633,
+        "ev": -0.0737327125763646
+      },
+      {
+        "key": "away",
+        "label": "客胜",
+        "odds": 3.17,
+        "probability": 0.27335151968021354,
+        "ev": -0.1334756826137231
+      },
+      {
+        "key": "draw",
+        "label": "平局",
+        "odds": 3.02,
+        "probability": 0.27917636079146013,
+        "ev": -0.15688739040979038
+      }
+    ],
+    "scores": [
+      {
+        "score": "1-0",
+        "probability": 0.127555703100401
+      },
+      {
+        "score": "1-1",
+        "probability": 0.12731052320813854
+      },
+      {
+        "score": "0-0",
+        "probability": 0.09166623383644608
+      },
+      {
+        "score": "0-1",
+        "probability": 0.0914900385210674
+      },
+      {
+        "score": "2-0",
+        "probability": 0.08874836846939704
+      }
+    ],
+    "goals": {
+      "buckets": {
+        "0-1": 0.3107,
+        "2-3": 0.4702,
+        "4+": 0.2191
+      },
+      "over25": 0.4276,
+      "under25": 0.5724,
+      "btts": 0.4744
+    },
+    "confidence": 0.6893,
+    "risks": [
+      "赔率倾向较清晰，但仍需赛前阵容确认"
+    ]
+  },
+  {
+    "created_at": "2026-06-03T00:28:24.355545+08:00",
+    "match": {
+      "id": "2040086",
+      "match_num": "周二202",
+      "league": "国际赛",
+      "home_team": "格鲁吉亚",
+      "away_team": "罗马尼亚",
+      "kickoff": "2026-06-03T01:00:00+08:00",
+      "source": "sporttery",
+      "handicap": {
+        "home": 4.66,
+        "draw": 3.65,
+        "away": 1.56,
+        "goal_line": "-1",
+        "updated_at": "2026-06-02 18:35:13"
+      }
+    },
+    "odds": {
+      "home": 2.07,
+      "draw": 3.02,
+      "away": 3.17
+    },
+    "xg": {
+      "home": 1.39,
+      "away": 1.0,
+      "total": 2.39
+    },
+    "probabilities": {
+      "home": 0.4475,
+      "draw": 0.2792,
+      "away": 0.2734
+    },
+    "poisson_probabilities": {
+      "home": 0.4596,
+      "draw": 0.2706,
+      "away": 0.2697
+    },
+    "implied_probabilities": {
+      "home": 0.4276,
+      "draw": 0.2931,
+      "away": 0.2792
+    },
+    "recommendation": {
+      "key": "home",
+      "label": "主胜",
+      "odds": 2.07,
+      "probability": 0.44747211952832633,
+      "ev": -0.0737327125763646
+    },
+    "options": [
+      {
+        "key": "home",
+        "label": "主胜",
+        "odds": 2.07,
+        "probability": 0.44747211952832633,
+        "ev": -0.0737327125763646
+      },
+      {
+        "key": "away",
+        "label": "客胜",
+        "odds": 3.17,
+        "probability": 0.27335151968021354,
+        "ev": -0.1334756826137231
+      },
+      {
+        "key": "draw",
+        "label": "平局",
+        "odds": 3.02,
+        "probability": 0.27917636079146013,
+        "ev": -0.15688739040979038
+      }
+    ],
+    "scores": [
+      {
+        "score": "1-0",
+        "probability": 0.127555703100401
+      },
+      {
+        "score": "1-1",
+        "probability": 0.12731052320813854
+      },
+      {
+        "score": "0-0",
+        "probability": 0.09166623383644608
+      },
+      {
+        "score": "0-1",
+        "probability": 0.0914900385210674
+      },
+      {
+        "score": "2-0",
+        "probability": 0.08874836846939704
+      }
+    ],
+    "goals": {
+      "buckets": {
+        "0-1": 0.3107,
+        "2-3": 0.4702,
+        "4+": 0.2191
+      },
+      "over25": 0.4276,
+      "under25": 0.5724,
+      "btts": 0.4744
+    },
+    "confidence": 0.6893,
+    "risks": [
+      "赔率倾向较清晰，但仍需赛前阵容确认"
+    ]
+  }
+]

@@ -1,0 +1,8 @@
+# Local Netlify folder
+.netlify
+.run
+node_modules
+package-lock.json
+data/*.db
+data/admin_token.txt
+data/secret_key.txt
